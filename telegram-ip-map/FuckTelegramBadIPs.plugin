@@ -1,10 +1,10 @@
-#!name = Fuck Telegram Bad IPs
-#!desc = Telegram 客户端垃圾 IP 映射为优质 IP
+#!name = Better Telegram IPs
+#!desc = 更好的Telegram IP，多IP映射需更新到Loon3.5.4（最新商店版）
 #!author = @DuoJla
 #!homepage = https://github.com/DuoJLa/Loon
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
-#!loon_version = 3.5.3
-#!date = 2026-12-14
+#!loon_version = 3.5.4
+#!date = 2026-12-14 18:08:27
 #!tag = Telegram,IP映射
 #!type = normal
 
