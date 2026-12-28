@@ -1,0 +1,17 @@
+#!name = 携程旅行去开屏
+#!desc = 屏蔽携程广告域名与行程广告接口
+#!author = DuoJLa
+#!homepage = https://github.com/DuoJLa/Loon
+#!icon = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/xiechenglvxing.png
+#!date = 2026-12-29
+#!tag = 携程,去开屏,广告拦截
+#!type = rule
+
+[Rule]
+DOMAIN, ma-adx.ctrip.com, REJECT
+
+[Rewrite]
+^https?:\/\/m\.ctrip\.com\/restapi\/soa2\/13916\/json\/tripAds reject-dict
+
+[MitM]
+hostname = m.ctrip.com
